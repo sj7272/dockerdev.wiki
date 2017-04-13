@@ -15,4 +15,4 @@ Allow drives to be accessible from Win PC
 Edit /etc/samba/smb.conf - follow details from [this](http://askubuntu.com/questions/820549/ubuntu-16-samba-server-with-windows-10-client-tutorial-howto) page 
 
 ## Development
-Node, npm, docker, git
+curl, node, npm, yarn, docker, git
