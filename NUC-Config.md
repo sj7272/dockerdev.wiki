@@ -27,6 +27,7 @@ curl, node, npm, yarn, docker, git
 `apt-cache policy docker-engine`
 
 `sudo apt-get install -y docker-engine`
+`sudo usermod -aG docker $(whoami)`
 
 
 
