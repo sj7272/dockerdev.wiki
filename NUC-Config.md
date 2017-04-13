@@ -28,7 +28,5 @@ curl, node, npm, yarn, docker, git
 
 `sudo apt-get install -y docker-engine`
 
-`sudo systemctl status docker`
-
 
 
