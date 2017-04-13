@@ -29,5 +29,7 @@ curl, node, npm, yarn, docker, git
 `sudo apt-get install -y docker-engine`
 `sudo usermod -aG docker $(whoami)`
 
-
+### sublime etxt 3
+`sudo add-apt-repository -y ppa:webupd8team/sublime-text-3`
+Then install via software centre
 
