@@ -33,5 +33,5 @@ curl, node, npm, yarn, docker, git
 
 `sudo add-apt-repository -y ppa:webupd8team/sublime-text-3`
 
-Then install via software centre
+Then install via software centre see [link](http://tipsonubuntu.com/2015/03/27/install-sublime-text-2-3-ubuntu-15-04/)
 
